@@ -172,8 +172,8 @@ Raw comment data is not included due to API and usage limitations.
 
 ## Project Structure
 
-* `INFO617_Monika_Saradha.pptx` – presentation
-* `TA.docx` – dataset references and sources
+* `presentation.pptx` – presentation
+* `data.docx` – dataset references and sources
 * `README.md` – project overview
 
 
